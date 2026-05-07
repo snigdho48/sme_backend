@@ -1,0 +1,35 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.python-version
+
+# Django runtime artifacts
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+faiss_indexes/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+celerybeat-schedule
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
